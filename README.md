@@ -10,7 +10,7 @@ This page is the central place for what I make. Some of it you can download and 
 |---|---|---|
 | **[ScoutAI](https://github.com/ti-mak/scoutai-releases)** | Mac and Windows app that finds jobs on companies' own job boards | [Download](https://github.com/ti-mak/scoutai-releases/releases/latest) |
 | **[PSI Median Runner](https://github.com/ti-mak/psi-median-runner)** | Runs PageSpeed Insights several times and reports the median, so the score means something | [Open the tool](https://ti-mak.github.io/psi-median-runner/) |
-| **[Timak Themes](https://github.com/ti-mak/timak-themes)** | Four dark themes for the Claude desktop app, including live backdrops that react to your chat | [Install](https://github.com/ti-mak/timak-themes#install) |
+| **[Timak Themes](https://github.com/ti-mak/timak-themes)** | Five dark themes for the Claude desktop app, including live backdrops that react to your chat | [Install](https://github.com/ti-mak/timak-themes#install) |
 | **[Timak Mods](https://github.com/ti-mak/timak-mods)** | Claude Code add-ons: carry on after a usage limit, and see upload progress | [Install](https://github.com/ti-mak/timak-mods#install) |
 | **[Core Framework, self-hosted](https://github.com/ti-mak/core-framework)** | Run the Core Framework CSS builder on your computer, with a library for saved projects | [Set up](https://github.com/ti-mak/core-framework#set-up) |
 | **[Jira to Sheets sync](https://github.com/ti-mak/jira-tracker-sync)** | Keeps a status column in a Google Sheet in step with Jira | [Set up](https://github.com/ti-mak/jira-tracker-sync#set-up) |
