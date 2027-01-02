@@ -15,8 +15,6 @@ This page is the central place for what I make. Some of it you can download and 
 | **[Core Framework, self-hosted](https://github.com/ti-mak/core-framework)** | Run the Core Framework CSS builder on your computer, with a library for saved projects | [Set up](https://github.com/ti-mak/core-framework#set-up) |
 | **[Jira to Sheets sync](https://github.com/ti-mak/jira-tracker-sync)** | Keeps a status column in a Google Sheet in step with Jira | [Set up](https://github.com/ti-mak/jira-tracker-sync#set-up) |
 
-I also have [plugins on WordPress.org](https://profiles.wordpress.org/temak/#content-plugins).
-
 ## How I build things
 
 **[Read the case studies](https://github.com/ti-mak/case-studies)**: the problem, how each tool works and the decisions behind it.
@@ -38,4 +36,4 @@ Made by other people, and part of my Claude Code setup:
 
 ## Find me
 
-[Portfolio](https://hushed-wildcat-d3e.notion.site/Tolulope-Makinde-6a7680d3c2354c3d8a50b53c0201ffd1) · [WordPress.org](https://profiles.wordpress.org/temak/)
+[Portfolio](https://hushed-wildcat-d3e.notion.site/Tolulope-Makinde-6a7680d3c2354c3d8a50b53c0201ffd1) · [WordPress.org](https://profiles.wordpress.org/timak/)
